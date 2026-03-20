@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Smart Campus AI</title>
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+<h1>🎓 Smart Campus AI Assistant</h1>
+
+<!-- CHAT -->
+<div class="chat-container">
+    <div id="chat" class="chat-messages"></div>
+
+    <div class="chat-input">
+        <input id="input" placeholder="Ask something..." />
+        <button onclick="send()">Send</button>
+    </div>
+</div>
+
+<!-- SUMMARIZER -->
+<div class="summarizer-container">
+    <h2>📝 Meeting Summarizer</h2>
+
+    <textarea id="meeting" placeholder="Paste meeting notes..."></textarea>
+    <button onclick="summarize()">Summarize</button>
+
+    <div id="summary" class="summary-box"></div>
+</div>
+
+<script src="/script.js"></script>
+
+</body>
+</html>

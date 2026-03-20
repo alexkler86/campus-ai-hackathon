@@ -1,0 +1,122 @@
+body {
+    font-family: Arial;
+    margin: 0;
+    background: linear-gradient(to right, #0f172a, #1e3a8a);
+    color: white;
+}
+
+h1 {
+    text-align: center;
+    padding: 15px;
+}
+
+/* LEFT CHAT */
+.chat-container {
+    position: fixed;
+    left: 0;
+    top: 70px;
+    bottom: 0;
+    width: 64%;
+    display: flex;
+    flex-direction: column;
+    background: rgba(15, 23, 42, 0.9);
+    border-right: 1px solid rgba(255, 255, 255, 0.1);
+    box-sizing: border-box;
+}
+
+.chat-messages {
+    flex: 1;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+/* CHAT BUBBLES */
+.message {
+    margin: 10px 0;
+    padding: 12px 15px;
+    border-radius: 12px;
+    max-width: 70%;
+    line-height: 1.5;
+}
+
+.user {
+    background: #3b82f6;
+    color: white;
+    margin-left: auto;
+}
+
+.ai {
+    background: rgba(255, 255, 255, 0.1);
+    backdrop-filter: blur(5px);
+}
+
+/* INPUT */
+.chat-input {
+    display: flex;
+    padding: 12px;
+    background: rgba(15, 23, 42, 0.95);
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.chat-input input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+    outline: none;
+}
+
+.chat-input button {
+    margin-left: 10px;
+    padding: 10px 15px;
+    background: #3b82f6;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* RIGHT PANEL */
+.summarizer-container {
+    position: fixed;
+    right: 0;
+    top: 70px;
+    bottom: 0;
+    width: 36%;
+    background: rgba(30, 58, 138, 0.9);
+    padding: 20px;
+    overflow-y: auto;
+    box-sizing: border-box;
+}
+
+/* TEXTAREA */
+textarea {
+    width: 100%;
+    height: 140px;
+    padding: 10px;
+    border-radius: 8px;
+    border: none;
+}
+
+/* BUTTON */
+.summarizer-container button {
+    margin-top: 10px;
+    padding: 10px;
+    background: #60a5fa;
+    border: none;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* SUMMARY */
+.summary-box {
+    margin-top: 20px;
+}
+
+.summary-box p {
+    background: rgba(255, 255, 255, 0.1);
+    padding: 12px;
+    border-radius: 10px;
+    white-space: pre-wrap;
+}
